@@ -3,28 +3,28 @@
   * Users can use a demo login to try the site
   * Users can't use certain features without logging in 
 
-## 3. Profile
+## 2. Profile
   * Logged in users can view their points, name, avatar, and rewards
 
-## 4. Tasks
+## 3. Tasks
   * Logged in users can create tasks
   * Logged in users can mark tasks as completed and gain points
 
-## 5. Lists
+## 4. Lists
   * Logged in users can create list of tasks to help organize their chores
 
-## 6. List summary (time, num tasks, num completed)
+## 5. List summary (time, num tasks, num completed)
   * Logged in users can view the estimated time for a chore list
   * Logged in users can view number of tasks in the list
   * Logged in users can view number of tasks completed 
 
-## 7. Search
+## 6. Search
   * Logged in users can search for their chore lists
   * Logged in users can search for other users
 
-## 8. Bonus: Rewards
+## 7. Bonus: Rewards
   * Logged in users can designate rewards and give them values
   * Logged in users can redeem rewards by earning chore scores
 
-## 9. Bonus: Autocomplete SmartAdd of task properties
-## 10. Bonus: Subtasks
+## 8. Bonus: Autocomplete SmartAdd of task properties
+## 9. Bonus: Subtasks
