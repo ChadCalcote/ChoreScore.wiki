@@ -3,11 +3,8 @@
   * Users can use a demo login to try the site
   * Users can't use certain features without logging in 
 
-## 2. Scoreboards 
-  * All users can view the top 10 users with the most scores
-
 ## 3. Profile
-  * Logged in users can view their chore score, name, avatar 
+  * Logged in users can view their points, name, avatar, and rewards
 
 ## 4. Tasks
   * Logged in users can create tasks
