@@ -1,0 +1,2 @@
+Schema for PostgresQL using Sequelize ORM
+
