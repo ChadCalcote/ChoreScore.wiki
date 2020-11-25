@@ -126,7 +126,50 @@ Then there will be a signup form with an email, username, and password field and
 
 ### Acceptance Criteria
 
-### Signup
+## **ACCOUNT**
+##Questions##<br />
+###What will be the route for this page?###<br />
+* This page will be found at /users/userId/account
+###Does the user have to be logged in to see this page?###<br />
+* Yes, the user will need to be logged in.
+###Where will the user access this page?###<br />
+* This page is accessible from the main task list page, via a 'account' link in the upper righthand corner.
+###Will the user have a separate Account page?###<br />
+* The user will be taken to a separate page that pops up with their account information
+###What will the account page be called?###<br />
+* The account page will be called 'Account'
+###What will the user be able to do on the Account page?###<br />
+* The user will be able to view their point balance, their username, their chosen Reward, and change their password.
+###Will users be able to change their user name?###<br />
+* Not for the time being, although this is functionality that would be great for the future.
+###Will users be able to change their password on this page?###<br />
+* Yes, users should be able to change their password. This is an important feature for security reasons.
+###Will users be able to navigate to their Rewards page from here?###<br />
+* Clicking on the title of their reward should take them to the Rewards page.
+
+##Acceptance Criteria##<br />
+1. Given that I'm a logged-out user, and
+* When I try to access an Account page
+* I will be redirected to '/'.
+1. Given that I'm a logged-in user, and
+* When I'm on the account page
+* Then I will see my own account.
+1. Given that I'm a logged-in user, and
+* When I click on the 'account' link in the upper righthand corner
+* I will be routed to /users/myUserId/account
+1. Given that I'm a logged-in user, and 
+* When I click on the 'Account' link
+* I will be sent to a separate page (not a modal)
+1. Given that I'm a logged-in user, and
+* When I visit my 'Account' page, 
+* I will be able to view my username, chosen Reward, and point balance
+1. Given that I'm a logged-in user, and
+* When I visit my 'Account' page,
+* I will be able to change my password
+1. Given that I'm a logged-in user, and
+* When I visit my 'Account' page,
+* I would like to be able to click on my Reward to view more information about it on a separate page
+
 
 ## Lists
 
