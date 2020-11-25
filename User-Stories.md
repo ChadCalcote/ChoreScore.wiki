@@ -99,7 +99,7 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 ### Signup
 
-### Lists
+## Lists
 
 As a **logged-in user**, I want to **be able to create a list of chores** so that **I can keep track of related chores that I can organize in a way that is useful to me.**
 
@@ -112,7 +112,7 @@ As a **logged-in user**, I want to **be able to create a list of chores** so tha
 **Will the user be able to delete a list?**
 	-The user should be able to delete a list by selecting the list and removing it.
 
-###List Summary
+## List Summary
 
 As a **logged-in user**, I want to **be able to see a summary of my lists and how many incomplete tasks are in them** so that I **can see which list still has work to be done.**
 
