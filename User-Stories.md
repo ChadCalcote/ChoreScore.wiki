@@ -147,7 +147,7 @@ Then there will be a signup form with an email, username, and password field and
 ### Will users be able to navigate to their Rewards page from here?<br />
 * Clicking on the title of their reward should take them to the Rewards page.<br />
 
-##Acceptance Criteria<br />
+## Acceptance Criteria<br />
 1. Given that I'm a logged-out user, and
 * When I try to access an Account page
 * I will be redirected to '/'.
