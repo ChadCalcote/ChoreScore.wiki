@@ -70,10 +70,39 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 ### Questions
 
+**Will the user enter a username and an email address to signup?**
+
+* Yes the user will be required to have a valid email address and create a new username when signing up.
+
+**Will we confirm their password during signup?**
+
+* Yes we will verify the password with a confirm password field.
+
+**What routes should we use for signup?**
+
+* The user will be redirected to /signup route
+
+**Where should the user be redirected after signup?**
+
+* The user will be redirected to /welcome route
+
+**What happens if the user with the username or email already exists?**
+
+* The user will be provided with an error message stating the email and/or password already exists.
+
+**What happens if the user enters the wrong password confirmation?**
+
+* The user will be provided with an error message stating the passwords do not match.
+
 ### Acceptance Criteria
 
-### Signup
+1. Given that I'm a user who has not signed up yet and
 
+When I'm on the /signup route
+
+Then there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
+
+2. When I try to fill out the form with an email or username that already exists with a valid password
 ## **DEMO USER**
 
 ### Questions
