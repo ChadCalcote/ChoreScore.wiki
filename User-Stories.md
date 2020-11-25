@@ -129,7 +129,7 @@ Then there will be a signup form with an email, username, and password field and
 ## **ACCOUNT**
 ## Questions<br />
 ### What will be the route for this page?<br />
-* This page will be found at /users/userId/account<br />
+* This page will be found at /account<br />
 ### Does the user have to be logged in to see this page?<br />
 * Yes, the user will need to be logged in.<br />
 ### Where will the user access this page?<br />
@@ -156,7 +156,7 @@ Then there will be a signup form with an email, username, and password field and
 * Then I will see my own account.
 1. Given that I'm a logged-in user, and
 * When I click on the 'account' link in the upper righthand corner
-* I will be routed to /users/myUserId/account
+* I will be routed to /account
 1. Given that I'm a logged-in user, and 
 * When I click on the 'Account' link
 * I will be sent to a separate page (not a modal)
