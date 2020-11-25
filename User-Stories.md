@@ -4,65 +4,50 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 
 ### Questions
 
-**Will the user enter a username or an email address to login?**
+* **Will the user enter a username or an email address to login?**
+<br/>A: User will login via username and password
 
-* User will login via username and password
+* **What routes should we use for login?**
+<br>A: User will login via /login route
 
-**What routes should we use for login?**
+* **Where should the user be redirected after successfully logging in?**
+<br>A: User will be redirected to the /welcome
 
-* User will login via /login route
+* **What happens if the user doesn't exist yet?**
+<br>A: Display a message It's not me, It's you... Need valid login credentials.
 
-**Where should the user be redirected after successfully logging in?**
+* **What happens if the user enters the wrong password?**
+<br>A: Display a message "It's not me, It's you... Valid login credentials needed."
 
-* User will be redirected to the /welcome
+* **Should logging in use session-based or use token-based authentication?**
+<br>A: We will use session-based authentication for now
 
-**What happens if the user doesn't exist yet?**
-
-* Display a message It's not me, It's you... Need valid login credentials.
-
-**What happens if the user enters the wrong password?**
-
-* Display a message "It's not me, It's you... Valid login credentials needed."
-
-**Should logging in use session-based or use token-based authentication?**
-
-* We will use session-based authentication for now
-
-**Should this include allowing a user to reset their password?**
-
-* Not yet - this could be a great feature to add in the future.
+* **Should this include allowing a user to reset their password?**
+<br>A: Not yet - this could be a great feature to add in the future.
 
 ### Acceptance Criteria
+&nbsp;&nbsp;&nbsp;**Given** that I'm a logged-out user:
 
-1. **Given** that I'm a logged-out user and
-
-* **When** I'm on the /login route
-
-* **Then** there will be a login form with a username and password field and a "Login" button to submit the form.
+1. **When** I'm on the /login route
+<br>**Then** there will be a login form with a username and password field and a "Login" button to submit the form.
 
 2. **When** I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
-
-* **Then** at the top of the form, I will see an error message "It's not me, It's you... Valid login credentials needed."
+<br>**Then** at the top of the form, I will see an error message "It's not me, It's you... Valid login credentials needed."
 
 3. **When** I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
-
-* **Then** at the top of the form, I will see an error message "It's not me, It's you... Valid login credentials needed."
+<br>**Then** at the top of the form, I will see an error message "It's not me, It's you... Valid login credentials needed."
 
 4. **When** I try to fill out the form with a valid email and password and press Enter or press the "Login" button
+<br>**Then** I will be redirected to the homepage at the /welcome route
 
-* **Then** I will be redirected to the homepage at the /welcome route
+5. **When** I try to navigate to the homepage at the /welcome route
+<br>**Then** I will be redirected to the /login route
 
-5. **Given** that I am a logged-in user
+&nbsp;&nbsp;&nbsp; **Given** that I am a logged-in user:
+1. **When** I refresh the homepage at the /welcome route
+<br>**Then** I will still be logged in
 
-* **When** I refresh the homepage at the /welcome route
 
-* **Then** I will still be logged in
-
-6. **Given** that I am a logged-out user
-
-* **When** I try to navigate to the homepage at the /welcome route
-
-* **Then** I will be redirected to the /login route
 
 ## **SIGNUP**
 
