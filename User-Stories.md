@@ -103,18 +103,18 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 As a **logged-in user**, I want to **be able to create a list of chores** so that **I can keep track of related chores that I can organize in a way that is useful to me.**
 
-> **How does a user create a list?**
+**How does a user create a list?**
 > 	-There will be a button that allows the user to create a new list on their dashboard.
-> **What does a list comprise of?**
+**What does a list comprise of?**
 > 	-A name as well as any chores that the user adds to the list.
-> **Will the user be able to add existing chores to a list?**
+**Will the user be able to add existing chores to a list?**
 > 	-By viewing a chore directly, the user should be able to select a list to move it into.
-> **Will the user be able to delete a list?**
+**Will the user be able to delete a list?**
 > 	-The user should be able to delete a list by selecting the list and removing it.
 
 ## List Summary
 
 As a **logged-in user**, I want to **be able to see a summary of my lists and how many incomplete tasks are in them** so that I **can see which list still has work to be done.**
 
-> **How will the list summary be shown?**
+**How will the list summary be shown?**
 > 	-The lists should have a displayed name as well as how many incomplete chores are left in them. We can potentially have the available chore score to earn in the list displayed as well.
