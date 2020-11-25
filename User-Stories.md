@@ -1,5 +1,7 @@
 ## **LOGIN**
 
+As an **unauthorized user**, I want to **be able to login to the website via a form**, so that I can **access my private information**.
+
 ### Questions
 
 **Will the user enter a username or an email address to login?**
@@ -20,7 +22,7 @@
 
 **What happens if the user enters the wrong password?**
 
-* Display a message It's not me, It's you... Need valid login credentials.
+* Display a message "It's not me, It's you... Valid login credentials needed."
 
 **Should logging in use session-based or use token-based authentication?**
 
@@ -32,9 +34,39 @@
 
 ### Acceptance Criteria
 
-### Signup
+1. **Given** that I'm a logged-out user and
+
+* **When** I'm on the /login route
+
+* **Then** there will be a login form with a username and password field and a "Login" button to submit the form.
+
+2. **When** I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
+
+* **Then** at the top of the form, I will see an error message "It's not me, It's you... Valid login credentials needed."
+
+3. **When** I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
+
+* **Then** at the top of the form, I will see an error message "It's not me, It's you... Valid login credentials needed."
+
+4. **When** I try to fill out the form with a valid email and password and press Enter or press the "Login" button
+
+* **Then** I will be redirected to the homepage at the /welcome route
+
+5. **Given** that I am a logged-in user
+
+* **When** I refresh the homepage at the /welcome route
+
+* **Then** I will still be logged in
+
+6. **Given** that I am a logged-out user
+
+* **When** I try to navigate to the homepage at the /welcome route
+
+* **Then** I will be redirected to the /login route
 
 ## **SIGNUP**
+
+As an **unauthorized user**, I want to **be able to sign up for the website via a signup form**, so that I can **access ChoreScore**.
 
 ### Questions
 
