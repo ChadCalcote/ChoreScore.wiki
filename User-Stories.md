@@ -190,3 +190,87 @@ As a **logged-in user**, I want to **be able to see a summary of my lists and ho
 
 **How will the list summary be shown?**
 * The lists should have a displayed name as well as how many incomplete chores are left in them. We can potentially have the available chore score to earn in the list displayed as well.
+
+
+## **Chores**<br />
+### Questions<br />
+
+** What will be the route for this page?**<br />
+* This page will be found at /lists/listId/chores<br />
+** Can a user view all of their Chores without them being sorted into individual Lists?**<br />
+* Yes, the user will be able to view an unsorted list of Chores.<br />
+** How will a user add a new Chore?**<br />
+* A user will click on a list to add a Chore to that list, and there will be a text bar with an "add a Chore" placeholder prompt<br />
+* When the user clicks into the text bar and starts typing, the "Add Chore" button will appear.<br />
+** Will the page refresh when a user adds a new Chore?**<br />
+* No, because that would be a poor user experience<br />
+** What happens if a user tries to add an empty/blank Chore to a list?**<br />
+* The user will not be able to, because the "Add a Chore" button will be disabled until they start typing.<br />
+** How will the user know what Chore they are editing?**<br />
+* The active Chore will become highlighted in yellow when they click on it.<br />
+** How will a user mark a Chore as complete?**<br />
+* There will be a checkmark button at the top of the list that, when clicked, marks the active Chore as done.<br />
+** Will a user be able to add Notes to a Chore?**<br />
+* This is something to discuss in the group. It means adding an additional table column to Chores.<br />
+** Can a user assign a Due Date to a Chore?**<br />
+* This is something to discuss in the group. It means adding an additional table column to Chores, and potentially more sidebar links, as well as additional sorting functions.<br />
+** Can a user edit a Chore name?**<br />
+* A user can edit a Chore name.<br />
+** Can a user delete a Chore?**<br />
+* Yes, a user can delete a Chore.<br />
+** Can a user recover a deleted Chore?**<br />
+* Not at this time.<br />
+** Where will a user assign a Chore's point value?**<br />
+* A user will assign a Chore's point value when adding the Chore.<br />
+** Will a Chore value be required?**<br />
+* No, it is optional.<br />
+** Will a user be able to see completed Chores?**<br />
+* Yes, users can see completed Chores.<br />
+
+### Acceptance Criteria<br />
+1. **Given** that I'm a logged-out user, and<br />
+* **When** I try to access the Chores page<br />
+* **Then** I will be redirected to '/'.<br />
+2. **Given** that I'm a logged-in user, and<br />
+* **When** I try to access a list's Chores,<br />
+* **Then** I will be sent to /list/listId/chores without the entire page refreshing.<br />
+3. **Given** that I'm a user who wishes to view a list's Chores,<br />
+* **When** I click on a list<br />
+* **Then** I will see that list's Chores.<br />
+4. **Given** that I'm a user who wishes to view an individual chore, and<br />
+* **When** I click on that Chore,<br />
+* **Then** I will be sent to /list/listId/choreId<br />
+5. **Given** that I'm a user who wishes to add a Chore,<br />
+* **When** I click on the "Add Chore" text bar,<br />
+* **Then** the "Add Chore" button appears.<br />
+6. **Given** that I'm a user who wishes to add a Chore,<br />
+* **When** I attempt to add a blank Chore,<br />
+* **Then** I cannot because the "Add Chore" button is grayed out.<br />
+7. **Given** that I'm a user who wishes to add a Chore,<br />
+* **When** I click on the "add Chore" text bar and begin typing,<br />
+* **Then** the 'Add Chore' button will become clickable.<br />
+8. **Given** that I'm a user who wishes to assign a point value to a Chore,<br />
+* **When** I create the Chore,<br />
+* **Then** I can assign an optional point value to the Chore in a box below the Chore name.<br />
+9. **Given** that I'm a user who wishes to edit a Chore,<br />
+* **When** I click on the Chore I wish to edit,<br />
+* **Then** the Chore becomes highlighted in yellow.<br />
+10. **Given** that I'm a user who wishes to edit a Chore,<br />
+* **When** I click on the Chore I wish to edit,<br />
+* **Then** a modal pops up that allows me to edit that Chore's text.<br />
+11. **Given** that I'm a user who wishes to save my Chore edit,<br />
+* **When** I click out of the text box containing the Chore name or point value,<br />
+* **Then** my edit automatically saves.<br />
+12. **Given** that I'm a user who wishes to delete a Chore,<br />
+* **When** I click on the Chore and click the Delete button,<br />
+* **Then** I am asked to confirm before the chore is deleted.<br />
+13. **Given** that I'm a user who wishes to see my incomplete Chores,<br />
+* **When** I click on the "Incomplete" tab,<br />
+* **Then** I can see my incomplete Chores.<br />
+14. **Given** that I'm a user who wishes to see completed Chores,<br />
+* **When** I click on the "Completed" tab,<br />
+* **Then** I can see my completed Chores.<br />
+15. **Given** that I'm a user who wants to see all of my Chores at once,<br />
+* **When** I click "All Tasks",<br />
+* **Then** I will see all of my Chores, regardless of which List they are in.<br />
+
