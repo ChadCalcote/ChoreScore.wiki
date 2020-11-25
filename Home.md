@@ -6,7 +6,7 @@ List of features needed for the minimum viable product, MVP
 
 ## User Stories
 List of user stories for each feature and their respective acceptance criteria
-<br> Link: [user-stories](https://github.com/ChadCalcote/ChoreScore/wiki/MVP-Feature-List)
+<br> Link: [user-stories](https://github.com/ChadCalcote/ChoreScore/wiki/User-Stories)
 
 ## Database Schema
 Schema of the PostgresQL database
