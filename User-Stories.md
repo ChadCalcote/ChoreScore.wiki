@@ -26,7 +26,7 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 <br>A: Not yet - this could be a great feature to add in the future.
 
 ### Acceptance Criteria
-&nbsp;&nbsp;&nbsp;**Given** that I'm a logged-out user:
+**Given** that I'm a logged-out user:
 
 1. **When** I'm on the /login route
 <br>**Then** there will be a login form with a username and password field and a "Login" button to submit the form.
@@ -43,11 +43,11 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 5. **When** I try to navigate to the homepage at the /welcome route
 <br>**Then** I will be redirected to the /login route
 
-&nbsp;&nbsp;&nbsp; **Given** that I am a logged-in user:
+**Given** that I am a logged-in user:
 1. **When** I refresh the homepage at the /welcome route
 <br>**Then** I will still be logged in
 
-
+<br>
 
 ## **SIGNUP**
 
@@ -55,207 +55,329 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 ### Questions
 
-**Will the user enter a username and an email address to signup?**
+* **Will the user enter a username and an email address to signup?**
+<br>A: Yes the user will be required to have a valid email address and create a new username when signing up.
 
-* Yes the user will be required to have a valid email address and create a new username when signing up.
+* **Will we confirm their password during signup?**
+<br>A: Yes we will verify the password with a confirm password field.
 
-**Will we confirm their password during signup?**
+* **What routes should we use for signup?**
+<br>A: The user will be redirected to /signup route
 
-* Yes we will verify the password with a confirm password field.
+* **Where should the user be redirected after signup?**
+<br>A: The user will be redirected to /welcome route
 
-**What routes should we use for signup?**
+* **What happens if the user with the username or email already exists?**
+<br>A: The user will be provided with an error message stating the email and/or password already exists.
 
-* The user will be redirected to /signup route
-
-**Where should the user be redirected after signup?**
-
-* The user will be redirected to /welcome route
-
-**What happens if the user with the username or email already exists?**
-
-* The user will be provided with an error message stating the email and/or password already exists.
-
-**What happens if the user enters the wrong password confirmation?**
-
-* The user will be provided with an error message stating the passwords do not match.
+* **What happens if the user enters the wrong password confirmation?**
+<br>A: The user will be provided with an error message stating the passwords do not match.
 
 ### Acceptance Criteria
 
-1. Given that I'm a user who has not signed up yet and
+**Given** that I'm a user who has not signed up yet:
 
-When I'm on the /signup route
+1. **When** I'm on the /signup route
+<br>**Then** there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
 
-Then there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
+2. **When** I try to fill out the form with an email or username that already exists with a valid password
+<br>**Then**
+<br>
 
-2. When I try to fill out the form with an email or username that already exists with a valid password
 ## **DEMO USER**
 
 ### Questions
 
-**What can a Demo User do?**
+* **What can a Demo User do?**
+<br>A: 
 
 ### Acceptance Criteria
 
-**Given** that I am a recruiter
+**Given** that I am a recruiter:
 
-* **When** I push the demo button
+1. **When** I push the demo button
+<br>**Then** I will be logged into a pre-seeded account
+<br>
 
-* **Then** I will be logged into a pre-seeded account
-
-
-### Signup
 
 ## **LOGOUT**
 
 ### Questions
 
 ### Acceptance Criteria
+<br>
 
-## **ACCOUNT**
-### Questions<br />
-**What will be the route for this page?**<br />
-* This page will be found at /account<br />
-**Does the user have to be logged in to see this page?**<br />
-* Yes, the user will need to be logged in.<br />
-**Where will the user access this page?**<br />
-* This page is accessible from the main task list page, via a 'account' link in the upper righthand corner.<br />
-**Will the user have a separate Account page?**<br />
-* The user will be taken to a separate page that pops up with their account information<br />
-**What will the account page be called?**<br />
-* The account page will be called 'Account'<br />
-**What will the user be able to do on the Account page?**<br />
-* The user will be able to view their point balance, their username, their chosen Reward, and change their password.<br />
-**Will users be able to change their user name?**<br />
-* Not for the time being, although this is functionality that would be great for the future.<br />
-**Will users be able to change their password on this page?**<br />
-* Yes, users should be able to change their password. This is an important feature for security reasons.<br />
-**Will users be able to navigate to their Rewards page from here?**<br />
-* Clicking on the title of their reward should take them to the Rewards page.<br />
+## ACCOUNT
+### Questions
+* **What will be the route for this page?**
+<br>A: This page will be found at /account
+
+* **Does the user have to be logged in to see this page?**
+<br>A: Yes, the user will need to be logged in.
+
+* **Where will the user access this page?**
+<br>A: This page is accessible from the main task list page, via a 'account' link in the upper righthand corner.
+
+* **Will the user have a separate Account page?**
+<br>A: The user will be taken to a separate page that pops up with their account information
+
+* **What will the account page be called?**
+<br>A: The account page will be called 'Account'
+
+* **What will the user be able to do on the Account page?**
+<br>A: The user will be able to view their point balance, their username, their chosen Reward, and change their password.
+
+* **Will users be able to change their user name?**
+<br>A: Not for the time being, although this is functionality that would be great for the future.
+
+* **Will users be able to change their password on this page?**
+<br>A: Yes, users should be able to change their password. This is an important feature for security reasons.
+
+* **Will users be able to navigate to their Rewards page from here?**
+<br>A: Clicking on the title of their reward should take them to the Rewards page.
+
+### Acceptance Criteria
+**Given** that I'm a logged-out user:
+1. **When** I try to access an Account page
+<br>**Then** I will be redirected to '/'.
+
+**Given** that I'm a logged-in user
+1. **When** I wish to view my Account details, and I'm on the account page
+<br>**Then** I will see my own account.
+
+2. **When** I wish to view my Account details, and I click on the 'account' link in the upper righthand corner
+<br>**Then** I will be routed to /account
+
+3. **When** I wish to view my Account, and I click on the 'Account' link
+<br>**Then** I will be sent to a separate page (not a modal)
+
+4. **When** I wish to view my Account details, and I visit my 'Account' page, 
+<br> **Then** I will be able to view my username, chosen Reward, and point balance
+
+5. **When** I wish to change my password, and I visit my 'Account' page,
+<br> **Then** I will be able to change my password
+
+6. **When** I wish to view more about my chosen Reward, and I visit my 'Account' page,
+<br> **Then** I would like to be able to click on my Reward to view more information about it on a separate page
+<br>
+
+## LISTS
+
+As a **logged-in user**, I want to **be able to create a list of chores**, 
+<br>so that **I can keep track of related chores that I can organize in a way that is useful to me.**
+
+### Questions
+
+* **How does a user create a list?**
+<br>A: There will be a button that allows the user to create a new list on their dashboard.
+
+* **What does a list comprise of?**
+<br>A: A name as well as any chores that the user adds to the list.
+
+* **Will the user be able to add existing chores to a list?**
+<br>A: By viewing a chore directly, the user should be able to select a list to move it into.
+
+* **Will the user be able to delete a list?**
+<br>A: The user should be able to delete a list by selecting the list and removing it.
+<br>
+
+## LIST SUMMARY
+
+As a **logged-in user**, I want to **be able to see a summary of my lists and how many incomplete tasks are in them**, 
+<br>so that I **can see which list still has work to be done.**
+
+### Questions
+
+* **How will the list summary be shown?**
+<br>A: The lists should have a displayed name as well as how many incomplete chores are left in them. We can potentially have the available chore score to earn in the list displayed as well.
+<br>
+
+## CHORES
+
+### Questions
+
+* **What will be the route for this page?**
+<br>A: This page will be found at /lists/listId/chores
+
+* **Can a user view all of their Chores without them being sorted into individual Lists?**
+<br>A: Yes, the user will be able to view an unsorted list of Chores.
+
+* **How will a user add a new Chore?**
+<br>A: A user will click on a list to add a Chore to that list, and there will be a text bar with an "add a Chore" placeholder prompt
+<br>When the user clicks into the text bar and starts typing, the "Add Chore" button will appear.
+
+* **Will the page refresh when a user adds a new Chore?**
+<br>A: No, because that would be a poor user experience
+
+* **What happens if a user tries to add an empty/blank Chore to a list?**
+<br>A: The user will not be able to, because the "Add a Chore" button will be disabled until they start typing.
+
+* **How will the user know what Chore they are editing?**
+<br>A: The active Chore will become highlighted in yellow when they click on it.
+
+* **How will a user mark a Chore as complete?**
+<br>A: There will be a checkmark button at the top of the list that, when clicked, marks the active Chore as done.
+
+* **Will a user be able to add Notes to a Chore?**
+<br>A: This is something to discuss in the group. It means adding an additional table column to Chores.
+
+* **Can a user assign a Due Date to a Chore?**
+<br>A: This is something to discuss in the group. It means adding an additional table column to Chores, and potentially more sidebar links, as well as additional sorting functions.
+
+* **Can a user edit a Chore name?**
+<br>A: A user can edit a Chore name.
+
+* **Can a user delete a Chore?**
+<br>A: Yes, a user can delete a Chore.
+
+* **Can a user recover a deleted Chore?**
+<br>A: Not at this time.
+
+* **Where will a user assign a Chore's point value?**
+<br>A: A user will assign a Chore's point value when adding the Chore.
+
+* **Will a Chore value be required?**
+<br>A: No, it is optional.
+
+* **Will a user be able to see completed Chores?**
+<br>A: Yes, users can see completed Chores.
 
 ### Acceptance Criteria<br />
-1. **Given** that I'm a logged-out user, and
-* **When** I try to access an Account page
-* **Then** I will be redirected to '/'.
-2. **Given** that I'm a logged-in user who wishes to view my Account details, and
-* **When** I'm on the account page
-* **Then** I will see my own account.
-3. **Given** that I'm a logged-in user who wishes to view my Account details, and
-* **When** I click on the 'account' link in the upper righthand corner
-* **Then** I will be routed to /account
-4. **Given** that I'm a logged-in user who wishes to view my Account, and 
-* **When** I click on the 'Account' link
-* **Then** I will be sent to a separate page (not a modal)
-5. **Given** that I'm a logged-in user who wishes to view my Account details, and
-* **When** I visit my 'Account' page, 
-* **Then** I will be able to view my username, chosen Reward, and point balance
-6. **Given** that I'm a logged-in user who wishes to change my password, and
-* **When** I visit my 'Account' page,
-* **Then** I will be able to change my password
-7. **Given** that I'm a logged-in user who wishes to view more about my chosen Reward, and
-* **When** I visit my 'Account' page,
-* **Then** I would like to be able to click on my Reward to view more information about it on a separate page
+**Given** that I'm a logged-out user: 
+1. **When** I try to access the Chores page
+<br>**Then** I will be redirected to '/'.
+
+**Given** that I'm a logged-in user: 
+1. **When** I try to access a list's Chores,
+<br> **Then** I will be sent to /list/listId/chores without the entire page refreshing.
+
+2. **When** I wish to view a list's Chores, and I click on a list
+<br>**Then** I will see that list's Chores.
+
+3. **When** I wish to view an individual chore, and I click on that Chore,
+<br> **Then** I will be sent to /list/listId/choreId
+
+4. **When** I wish to add a Chore, and I click on the "Add Chore" text bar,
+<br> **Then** the "Add Chore" button appears.
+
+5. **When** I wish to add a Chore, and I attempt to add a blank Chore,
+<br> **Then** I cannot because the "Add Chore" button is grayed out.
+
+6. **When** I wish to add a Chore, and I click on the "add Chore" text bar and begin typing,
+<br> **Then** the 'Add Chore' button will become clickable.
+
+7. **When** I wish to assign a point value to a Chore, I create the Chore,
+<br> **Then** I can assign an optional point value to the Chore in a box below the Chore name.
+
+8. **When** I wish to edit a Chore, and I click on the Chore I wish to edit,
+<br> **Then** the Chore becomes highlighted in yellow.
+
+9. **When** I wish to edit a Chore, I click on the Chore I wish to edit,
+<br>**Then** a modal pops up that allows me to edit that Chore's text.
+
+10. **When** I wish to save my Chore edit, and I click out of the text box containing the Chore name or point value,
+<br> **Then** my edit automatically saves.
+
+11. **When** I wish to delete a Chore and I click on the Chore and click the Delete button,
+<br> **Then** I am asked to confirm before the chore is deleted.
+
+12. **When** I wish to see my incomplete Chores, and I click on the "Incomplete" tab,
+<br> **Then** I can see my incomplete Chores.
+
+13. **When** I wish to see completed Chores, and I click on the "Completed" tab,
+<br> **Then** I can see my completed Chores.
+
+14. **When** I want to see all of my Chores at once, and I click "All Tasks",
+<br>**Then** I will see all of my Chores, regardless of which List they are in.
+<br>
+
+## BONUS - SEE ALL THE REWARDS
+As a **logged-in user**, I want to **see all the rewards that I can redeem as a list on the reward page**, so that **I can use my points to redeem a reward**.
+
+### Questions
+* **Will the user be able to see their reward points on the rewards page?**
+<br>A: Yes, the user's total points will be displayed on this page. 
+
+* **Will the user be able to reorder the reward list by descending or ascending order of the rewardValue?**
+<br>A: not yet, this will be a future feature.
+
+* **Will the user be able to see the description of a reward on the list?**
+<br>A: Yes, the users will be able to view the details of a reward.
+
+* **Will the user be able to search a reward in a search box?**
+<br>A: not yet, this will be a future feature.
+
+* **Will we allow the user to edit a reward after the reward being created?**
+<br>A: Yes, the user can click on an EDIT button to begin their edits. 
+
+* **Will we allow the user to delete a reward after the reward being created?**
+<br>A: Yes, the user can click on a DELETE button to delete their reward entry. 
+
+* **What happens if the user clicks on the redeem button?** 
+<br>A: There will be a congratulations message. The redeemed reward entry will be removed from the list. The corresponding reward value points will be subtracted from the user’s points. 
+
+* **What happens if the user tries to redeem a reward with insufficient points?**
+<br>A: A message will be displayed indicating “Sorry, you don’t have enough points. Do more Chores!”
 
 
-## Lists
+### Acceptance Criteria
+**Given** that I'm a logged-in user: 
 
-As a **logged-in user**, I want to **be able to create a list of chores** so that **I can keep track of related chores that I can organize in a way that is useful to me.**
+1. **When** I’m on the /rewards route
+<br>**Then** there will be a list of rewards.
 
-**How does a user create a list?**
-* There will be a button that allows the user to create a new list on their dashboard.
-**What does a list comprise of?**
-* A name as well as any chores that the user adds to the list.
-**Will the user be able to add existing chores to a list?**
-* By viewing a chore directly, the user should be able to select a list to move it into.
-**Will the user be able to delete a list?**
-* The user should be able to delete a list by selecting the list and removing it.
+2. **When** I try to add a new reward
+<br>**Then** there will be an ADD button and I will be redirected to the add-reward page at the /rewards/add route.
 
-## List Summary
+3. **When** I try to edit my reward
+<br>**Then** there will be an EDIT button and when I click on it, I will be redirected to the add-reward page at the /rewards/add route with prefilled data. 
 
-As a **logged-in user**, I want to **be able to see a summary of my lists and how many incomplete tasks are in them** so that I **can see which list still has work to be done.**
+4. **When** I try to delete a reward
+<br>**Then** there will be an DELETE button and when I click on it, the reward will be deleted from the list
 
-**How will the list summary be shown?**
-* The lists should have a displayed name as well as how many incomplete chores are left in them. We can potentially have the available chore score to earn in the list displayed as well.
+5. **When** I try to redeem a reward
+<br>**Then** I will see a REDEEM button next to the reward entry. 
 
+6. **When** I try to go back to my home page
+<br>**Then** I will see a HOME button that I can click on, which will bring me back to the home page. 
+<br>
 
-## **Chores**<br />
-### Questions<br />
+## BONUS - ADD A REWARD
+As a **logged-in user**, I want to **create a reward via a form** so that **I can add that reward to the reward list**. 
 
-** What will be the route for this page?**<br />
-* This page will be found at /lists/listId/chores<br />
-** Can a user view all of their Chores without them being sorted into individual Lists?**<br />
-* Yes, the user will be able to view an unsorted list of Chores.<br />
-** How will a user add a new Chore?**<br />
-* A user will click on a list to add a Chore to that list, and there will be a text bar with an "add a Chore" placeholder prompt<br />
-* When the user clicks into the text bar and starts typing, the "Add Chore" button will appear.<br />
-** Will the page refresh when a user adds a new Chore?**<br />
-* No, because that would be a poor user experience<br />
-** What happens if a user tries to add an empty/blank Chore to a list?**<br />
-* The user will not be able to, because the "Add a Chore" button will be disabled until they start typing.<br />
-** How will the user know what Chore they are editing?**<br />
-* The active Chore will become highlighted in yellow when they click on it.<br />
-** How will a user mark a Chore as complete?**<br />
-* There will be a checkmark button at the top of the list that, when clicked, marks the active Chore as done.<br />
-** Will a user be able to add Notes to a Chore?**<br />
-* This is something to discuss in the group. It means adding an additional table column to Chores.<br />
-** Can a user assign a Due Date to a Chore?**<br />
-* This is something to discuss in the group. It means adding an additional table column to Chores, and potentially more sidebar links, as well as additional sorting functions.<br />
-** Can a user edit a Chore name?**<br />
-* A user can edit a Chore name.<br />
-** Can a user delete a Chore?**<br />
-* Yes, a user can delete a Chore.<br />
-** Can a user recover a deleted Chore?**<br />
-* Not at this time.<br />
-** Where will a user assign a Chore's point value?**<br />
-* A user will assign a Chore's point value when adding the Chore.<br />
-** Will a Chore value be required?**<br />
-* No, it is optional.<br />
-** Will a user be able to see completed Chores?**<br />
-* Yes, users can see completed Chores.<br />
+### Questions
+* **What fields are on the create-reward form?**
+<br>A: Reward name, points of the reward, description of the reward.
 
-### Acceptance Criteria<br />
-1. **Given** that I'm a logged-out user, and<br />
-* **When** I try to access the Chores page<br />
-* **Then** I will be redirected to '/'.<br />
-2. **Given** that I'm a logged-in user, and<br />
-* **When** I try to access a list's Chores,<br />
-* **Then** I will be sent to /list/listId/chores without the entire page refreshing.<br />
-3. **Given** that I'm a user who wishes to view a list's Chores,<br />
-* **When** I click on a list<br />
-* **Then** I will see that list's Chores.<br />
-4. **Given** that I'm a user who wishes to view an individual chore, and<br />
-* **When** I click on that Chore,<br />
-* **Then** I will be sent to /list/listId/choreId<br />
-5. **Given** that I'm a user who wishes to add a Chore,<br />
-* **When** I click on the "Add Chore" text bar,<br />
-* **Then** the "Add Chore" button appears.<br />
-6. **Given** that I'm a user who wishes to add a Chore,<br />
-* **When** I attempt to add a blank Chore,<br />
-* **Then** I cannot because the "Add Chore" button is grayed out.<br />
-7. **Given** that I'm a user who wishes to add a Chore,<br />
-* **When** I click on the "add Chore" text bar and begin typing,<br />
-* **Then** the 'Add Chore' button will become clickable.<br />
-8. **Given** that I'm a user who wishes to assign a point value to a Chore,<br />
-* **When** I create the Chore,<br />
-* **Then** I can assign an optional point value to the Chore in a box below the Chore name.<br />
-9. **Given** that I'm a user who wishes to edit a Chore,<br />
-* **When** I click on the Chore I wish to edit,<br />
-* **Then** the Chore becomes highlighted in yellow.<br />
-10. **Given** that I'm a user who wishes to edit a Chore,<br />
-* **When** I click on the Chore I wish to edit,<br />
-* **Then** a modal pops up that allows me to edit that Chore's text.<br />
-11. **Given** that I'm a user who wishes to save my Chore edit,<br />
-* **When** I click out of the text box containing the Chore name or point value,<br />
-* **Then** my edit automatically saves.<br />
-12. **Given** that I'm a user who wishes to delete a Chore,<br />
-* **When** I click on the Chore and click the Delete button,<br />
-* **Then** I am asked to confirm before the chore is deleted.<br />
-13. **Given** that I'm a user who wishes to see my incomplete Chores,<br />
-* **When** I click on the "Incomplete" tab,<br />
-* **Then** I can see my incomplete Chores.<br />
-14. **Given** that I'm a user who wishes to see completed Chores,<br />
-* **When** I click on the "Completed" tab,<br />
-* **Then** I can see my completed Chores.<br />
-15. **Given** that I'm a user who wants to see all of my Chores at once,<br />
-* **When** I click "All Tasks",<br />
-* **Then** I will see all of my Chores, regardless of which List they are in.<br />
+* **Will the user be able to see the other rewards on this page?**
+<br>A: No, this page will not display the rewards list. 
 
+* **Will the user be able to see how many points they have on this page?**
+<br>A: Yes, they will be able to see their total points. 
+
+* **Is the user going to get hints about what to input for each field?**
+<br>A: Yes, for each field, there will be placeholder text to indicate what the expected data is.
+
+* **What happens if the user input invalid data?**
+<br>A: An specific message for each error will be displayed. 
+
+* **Will the user be allowed to save their input and continue the adding process later?**
+<br>A: No, but the user is allowed to edit the reward after the reward being created. 
+
+* **Will the user be able to clear their input and restart?**
+<br>A: No, unfortunately they will have to do itt manually.  
+
+### Acceptance Criteria
+**Given** that I'm a logged-in user: 
+1. **When** I try to type in information about the reward I want to add
+<br>**Then** I will see different input fields for me to put my information in. 
+
+2. **When** I finish adding the reward information
+<br> **Then** I will see an ADD button, and when I click on it, my reward entry will be saved. And I’ll be redirected back to the reward list page at /rewards route.
+
+3. **When** I try to cancel adding a new reward
+<br>**Then** I will see a CANCEL button, and when I click on it, my input will not be saved and I’ll be redirected back to the reward list page at /rewards route.
+
+4. **When** I try to go back to my home page
+<br> **Then** I will see a HOME button that I can click on, which will bring me back to the home page.
+<br>
