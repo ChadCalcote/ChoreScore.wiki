@@ -205,6 +205,32 @@ As a **logged-in user**, I want to **be able to see a summary of my lists and ho
 <br>A: The lists should have a displayed name as well as how many incomplete chores are left in them. We can potentially have the available chore score to earn in the list displayed as well.
 <br>
 
+## **SEARCH**
+
+### Questions
+
+* **Where will the search be located on the webpage?**
+<br>A: The search bar will be rendered at the top of the page.
+
+* **What will be the visual features indicating it is the search bar?**
+<br>A: The search bar will include a magnifying glass icon and placeholder text indicating the user to begin their search here.
+
+* **What is the purpose of the search bar?**
+<br>A: The user will utilize the search bar in order to find a specific result, that being a chore or list that they have stored. The search bar will return result(s) that includes any of the keyword that the user provided as input.
+
+### Acceptance Criteria
+
+**Given** that I'm a logged-in user: 
+
+1. **When** I’m on the /welcome route
+<br>**Then** I will have access to the search bar at the top of my page.
+
+2. **When** I use the search bar feature searching for "sweep"
+<br>**Then** The search bar will return all results (my chores) that include the keyword "sweep".
+
+**Given** that I'm a logged-out user: 
+1. <br>**Then** I will not have access to the /welcome route which includes the search bar feature.
+
 ## CHORES
 
 ### Questions
