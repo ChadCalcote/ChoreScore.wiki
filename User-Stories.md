@@ -80,9 +80,18 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 1. **When** I'm on the /signup route
 <br>**Then** there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
 
-2. **When** I try to fill out the form with an email or username that already exists with a valid password
-<br>**Then**
-<br>
+2. **When** I try to fill out the form with an email or username that already exists with a valid password and press the "Sign Up" button
+<br>**Then** at the top of the form, I will see a message that reads, "The email or username you provided already exists."
+
+3. **When** I try to fill out the form with a password shorter than 6 characters and press the "Sign Up" button
+<br>**Then** at the top of the form, I will see a message that reads, "Password must be at least 6 characters long."
+
+4. **When** I try to fill out the form with a valid email, username, and password and press the "Sign Up" button
+<br>**Then** I will be redirected to the welcome page at the /welcome route.
+
+5. **Given** that I am a user that just signed up
+<br>**When** I refresh the welcome page at the /welcome route
+<br>**Then** I will still be logged in
 
 ## **DEMO USER**
 
