@@ -229,7 +229,7 @@ As a **logged-in user**, I want to **be able to see a summary of my lists and ho
 <br>**Then** The search bar will return all results (my chores) that include the keyword "sweep".
 
 **Given** that I'm a logged-out user: 
-1. <br>**Then** I will not have access to the /welcome route which includes the search bar feature.
+1. **Then** I will not have access to the /welcome route which includes the search bar feature.
 
 ## CHORES
 
