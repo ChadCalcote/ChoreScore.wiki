@@ -98,16 +98,20 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 ### Questions
 
 * **What can a Demo User do?**
-<br>A: 
+<br>A: A Demo User will have full access to the website as a normal user would. They will be able to add chores to their own lists, score points towards their next reward, and view a list of available rewards.
+
+* **Does a Demo User have to sign up?**
+<br>A: A Demo User will not have to go through the sign up form and register. The demo setup will forgo this step to allow the user to experience the website in full.
+
+* **What is our goal of setting up a Demo User feature?**
+<br>A: We would like viewers of our website who are unsure if the application would be beneficial to them, to be able to experience the full functionality of our website before fully committing and going through the signup process.
 
 ### Acceptance Criteria
 
-**Given** that I am a recruiter:
+**Given** that I am a Demo User:
 
 1. **When** I push the demo button
-<br>**Then** I will be logged into a pre-seeded account
-<br>
-
+<br>**Then** I will be logged into a pre-seeded account and have full access to the ChoreScore website.
 
 ## **LOGOUT**
 
