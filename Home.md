@@ -11,3 +11,11 @@ List of user stories for each feature and their respective acceptance criteria
 ## Database Schema
 Schema of the PostgresQL database
 <br> Link: [database-schema](https://github.com/ChadCalcote/ChoreScore/wiki/Database-Schema)
+
+## API Documentation
+API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
+<br> Link: [api-documentation](https://github.com/ChadCalcote/ChoreScore/wiki/API-Documentation)
+
+## Frontend Routes
+Routes that return an HTML page that the user can interact with
+<br> Link: [frontend-routes](https://github.com/ChadCalcote/ChoreScore/wiki/Frontend-Routes)
