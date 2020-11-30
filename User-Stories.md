@@ -204,6 +204,8 @@ As a **logged-in user**, I want to **be able to create a list of chores**,
 2. **When** I have a list open, I can click on the "delete list" button.
 <br> **Then** I am prompted if I'm sure I want to delete the list, so I don't accidentally do so.
 
+3. **When** I select a chore, 
+<br> **Then** it will have an option for me to add it to a list via a dropdown.
 
 ## LIST SUMMARY
 
