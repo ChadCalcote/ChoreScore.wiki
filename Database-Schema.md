@@ -57,6 +57,8 @@ column name | data type | details
 id | integer | not null, primary key
 choreName | string(255) | not null
 value | integer | not null
+note | string(280) | 
+dueDate | datetime | 
 isCompleted | boolean | not null, default false
 listId | integer | not null, foreign key
 choreTypeId | integer | not null, foreign key
