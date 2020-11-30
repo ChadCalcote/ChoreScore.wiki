@@ -194,6 +194,17 @@ As a **logged-in user**, I want to **be able to create a list of chores**,
 <br>A: The user should be able to delete a list by selecting the list and removing it.
 <br>
 
+### Acceptance Criteria
+
+**Given** that I'm a logged-in user:
+
+1. **When** I am on my dashboard, I click on the "create list" button.
+<br> **Then** I am prompted to fill out the relevant information, such as the name of the list, what bonus points I get from completing the list, etc.
+
+2. **When** I have a list open, I can click on the "delete list" button.
+<br> **Then** I am prompted if I'm sure I want to delete the list, so I don't accidentally do so.
+
+
 ## LIST SUMMARY
 
 As a **logged-in user**, I want to **be able to see a summary of my lists and how many incomplete tasks are in them**, 
@@ -204,6 +215,16 @@ As a **logged-in user**, I want to **be able to see a summary of my lists and ho
 * **How will the list summary be shown?**
 <br>A: The lists should have a displayed name as well as how many incomplete chores are left in them. We can potentially have the available chore score to earn in the list displayed as well.
 <br>
+
+### Acceptance Criteria
+
+**Given** that I'm a logged-in user:
+
+1. **When** I am on my dashboard, 
+<br> **Then** I will see a list of all of the lists on one side of the page.
+
+2. **When** I look at my lists,
+<br> **Then** I will see the name of each list, how many tasks are incomplete in them, as well as the bonus points I would get for completing them.
 
 ## **SEARCH**
 
