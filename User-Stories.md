@@ -115,9 +115,27 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 ## **LOGOUT**
 
+As a **logged-in user**, I want to **logout via a button on the navigation bar**, so that I can **hide my account information to the rest of the users on this device.**
+
 ### Questions
 
+* **How do I logout as a logged-in user?**
+<br>A: A button will be available on the navigation bar to logout of the current session.
+
+* **Where will the user be redirected after logging out?**
+<br>A: The user will be redirected to the homepage('/') after logging out.
+
+
 ### Acceptance Criteria
+
+**Given** that I am a Logged In User:
+
+1. **When** I am viewing any page
+<br>**Then** I will be able to locate the logout button in the navigation bar.
+
+2. **When** I click on the logout button
+<br>**Then** I will be logged out of my account and will no longer have full access to the ChoreScore website and be redirected to the homepage.
+
 <br>
 
 ## ACCOUNT
