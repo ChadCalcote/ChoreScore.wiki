@@ -14,7 +14,7 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 <br>A: User will be redirected to the /welcome
 
 * **What happens if the user doesn't exist yet?**
-<br>A: Display a message It's not me, It's you... Need valid login credentials.
+<br>A: Display a message "It's not me, It's you... Need valid login credentials."
 
 * **What happens if the user enters the wrong password?**
 <br>A: Display a message "It's not me, It's you... Valid login credentials needed."
