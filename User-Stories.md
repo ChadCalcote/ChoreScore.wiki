@@ -38,13 +38,13 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 <br>**Then** at the top of the form, I will see an error message "It's not me, It's you... Valid login credentials needed."
 
 4. **When** I try to fill out the form with a valid email and password and press Enter or press the "Login" button
-<br>**Then** I will be redirected to the homepage at the /welcome route
+<br>**Then** I will be redirected to the Welcome Page at the /welcome route
 
-5. **When** I try to navigate to the homepage at the /welcome route
+5. **When** I try to navigate to the Welcome Page at the /welcome route
 <br>**Then** I will be redirected to the /login route
 
 **Given** that I am a logged-in user:
-1. **When** I refresh the homepage at the /welcome route
+1. **When** I refresh the Welcome Page at the /welcome route
 <br>**Then** I will still be logged in
 
 <br>
@@ -56,10 +56,10 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 ### Questions
 
 * **Will the user enter a username and an email address to signup?**
-<br>A: Yes the user will be required to have a valid email address and create a new username when signing up.
+<br>A: Yes, the user will be required to have a valid email address and create a new username when signing up.
 
 * **Will we confirm their password during signup?**
-<br>A: Yes we will verify the password with a confirm password field.
+<br>A: Yes, we will verify the password with a confirm password field.
 
 * **What routes should we use for signup?**
 <br>A: The user will be redirected to /signup route
@@ -68,7 +68,7 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 <br>A: The user will be redirected to /welcome route
 
 * **What happens if the user with the username or email already exists?**
-<br>A: The user will be provided with an error message stating the email and/or password already exists.
+<br>A: The user will be provided with an error message stating the email and/or username already exists.
 
 * **What happens if the user enters the wrong password confirmation?**
 <br>A: The user will be provided with an error message stating the passwords do not match.
@@ -78,10 +78,10 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 **Given** that I'm a user who has not signed up yet:
 
 1. **When** I'm on the /signup route
-<br>**Then** there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
+<br>**Then** there will be a signup form with an email, username, password, and confirm password field and a "Sign Up" button to submit the form.
 
 2. **When** I try to fill out the form with an email or username that already exists with a valid password and press the "Sign Up" button
-<br>**Then** at the top of the form, I will see a message that reads, "The email or username you provided already exists."
+<br>**Then** at the top of the form, I will see a message that reads, "The email or username you provided is already in use for an exisiting account."
 
 3. **When** I try to fill out the form with a password shorter than 6 characters and press the "Sign Up" button
 <br>**Then** at the top of the form, I will see a message that reads, "Password must be at least 6 characters long."
@@ -95,6 +95,8 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 
 ## **DEMO USER**
 
+As a **Demo User**, I would like to have **full access to the features of the website** in order to have a full understanding of what the **application** is capable of.
+
 ### Questions
 
 * **What can a Demo User do?**
@@ -103,8 +105,8 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 * **Does a Demo User have to sign up?**
 <br>A: A Demo User will not have to go through the sign up form and register. The demo setup will forgo this step to allow the user to experience the website in full.
 
-* **What is our goal of setting up a Demo User feature?**
-<br>A: We would like viewers of our website who are unsure if the application would be beneficial to them, to be able to experience the full functionality of our website before fully committing and going through the signup process.
+* **What is the goal of setting up a Demo User feature?**
+<br>A: We would like viewers of our website who are interested in our application to be able to experience the full functionality of our website before fully committing and going through the signup process.
 
 ### Acceptance Criteria
 
@@ -139,26 +141,29 @@ As a **logged-in user**, I want to **logout via a button on the navigation bar**
 <br>
 
 ## ACCOUNT
+
+As a **logged-in user**, I want to be able to **review my account information**, such as my **email**, **username**, **points** and **rewards**.
+
 ### Questions
 * **What will be the route for this page?**
 <br>A: This page will be found at /account
 
 * **Does the user have to be logged in to see this page?**
-<br>A: Yes, the user will need to be logged in.
+<br>A: Yes, the user will need to be logged in to view this page.
 
 * **Where will the user access this page?**
-<br>A: This page is accessible from the main task list page, via a 'account' link in the upper righthand corner.
+<br>A: This page is accessible from the Welcome page, via a 'account' link in the upper righthand corner.
 
 * **Will the user have a separate Account page?**
-<br>A: The user will be taken to a separate page that pops up with their account information
+<br>A: The user will be taken to a separate page that pops up with their account information.
 
 * **What will the account page be called?**
-<br>A: The account page will be called 'Account'
+<br>A: The account page will be called 'Account'.
 
 * **What will the user be able to do on the Account page?**
-<br>A: The user will be able to view their point balance, their username, their chosen Reward, and change their password.
+<br>A: The user will be able to view their point balance, username, and claimed Rewards. The user will also be able to change their password here.
 
-* **Will users be able to change their user name?**
+* **Will users be able to change their username?**
 <br>A: Not for the time being, although this is functionality that would be great for the future.
 
 * **Will users be able to change their password on this page?**
@@ -176,20 +181,20 @@ As a **logged-in user**, I want to **logout via a button on the navigation bar**
 1. **When** I wish to view my Account details, and I'm on the account page
 <br>**Then** I will see my own account.
 
-2. **When** I wish to view my Account details, and I click on the 'account' link in the upper righthand corner
-<br>**Then** I will be routed to /account
+2. **When** I wish to view my Account details, and I click on the 'Account' link in the upper righthand corner
+<br>**Then** I will be routed to /account.
 
 3. **When** I wish to view my Account, and I click on the 'Account' link
-<br>**Then** I will be sent to a separate page (not a modal)
+<br>**Then** I will be sent to a separate page (not a model).
 
 4. **When** I wish to view my Account details, and I visit my 'Account' page, 
-<br> **Then** I will be able to view my username, chosen Reward, and point balance
+<br> **Then** I will be able to view my username, chosen Reward, and point balance.
 
 5. **When** I wish to change my password, and I visit my 'Account' page,
-<br> **Then** I will be able to change my password
+<br> **Then** I will be able to change my password.
 
 6. **When** I wish to view more about my chosen Reward, and I visit my 'Account' page,
-<br> **Then** I would like to be able to click on my Reward to view more information about it on a separate page
+<br> **Then** I would be able to click on my Reward to view more information about it on a separate page
 <br>
 
 ## LISTS
@@ -200,7 +205,7 @@ As a **logged-in user**, I want to **be able to create a list of chores**,
 ### Questions
 
 * **How does a user create a list?**
-<br>A: There will be a button that allows the user to create a new list on their dashboard.
+<br>A: There will be a "Create" button that allows the user to create a new list on their dashboard.
 
 * **What does a list comprise of?**
 <br>A: A name as well as any chores that the user adds to the list.
@@ -209,7 +214,7 @@ As a **logged-in user**, I want to **be able to create a list of chores**,
 <br>A: By viewing a chore directly, the user should be able to select a list to move it into.
 
 * **Will the user be able to delete a list?**
-<br>A: The user should be able to delete a list by selecting the list and removing it.
+<br>A: The user should be able to delete a list by selecting the list and removing it with the "Delete List" button.
 <br>
 
 * **What if a user creates a chore that is not assigned to a list?**
@@ -220,14 +225,14 @@ As a **logged-in user**, I want to **be able to create a list of chores**,
 
 **Given** that I'm a logged-in user:
 
-1. **When** I am on my dashboard, I click on the "create list" button.
-<br> **Then** I am prompted to fill out the relevant information, such as the name of the list, etc.
+1. **When** I am on my dashboard, I can click on the "Create List" button to create a new chore list.
+<br> **Then** I am prompted to fill out the relevant information, such as the name of the list and a description of that list.
 
-2. **When** I have a list open, I can click on the "delete list" button.
-<br> **Then** I am prompted if I'm sure I want to delete the list, so I don't accidentally do so.
+2. **When** I have a list open, I can click on the "Delete List" button to delete a chore list.
+<br> **Then** I am prompted to confirm I want to delete the list, so I don't accidentally do so.
 
 3. **When** I select a chore, 
-<br> **Then** it will have an option for me to add it to a list via a dropdown.
+<br> **Then** it will have an option for me to add it to a list via a dropdown list.
 
 ## LIST SUMMARY
 
@@ -245,12 +250,14 @@ As a **logged-in user**, I want to **be able to see a summary of my lists and ho
 **Given** that I'm a logged-in user:
 
 1. **When** I am on my dashboard, 
-<br> **Then** I will see a list of all of the lists on one side of the page.
+<br> **Then** I will see a list of all of the chore lists on one side of the page.
 
 2. **When** I look at my lists,
-<br> **Then** I will see the name of each list, how many tasks are incomplete in them, in the future we can implement bonus points for completing a list.
+<br> **Then** I will see the name of each list and how many tasks are incomplete in them. In the future, we can implement bonus points for completing a list.
 
 ## **SEARCH**
+
+As a **logged-in user**, I would like to be able to **search through all of my lists for a certain chore.**
 
 ### Questions
 
@@ -278,29 +285,31 @@ As a **logged-in user**, I want to **be able to see a summary of my lists and ho
 
 ## CHORES
 
+As a **logged-in user**, I would like to be able to **view and add chores to my chore lists** to keep me organized and on track.
+
 ### Questions
 
 * **What will be the route for this page?**
-<br>A: This page will be found at /lists/listId/chores
+<br>A: This page will be found at /lists/:id/chores
 
 * **Can a user view all of their Chores without them being sorted into individual Lists?**
 <br>A: Yes, the user will be able to view an unsorted list of Chores.
 
 * **How will a user add a new Chore?**
-<br>A: A user will click on a list to add a Chore to that list, and there will be a text bar with an "add a Chore" placeholder prompt
+<br>A: A user will click on a list to add a Chore to that list, and there will be a text bar with an "Add a Chore" placeholder prompt
 <br>When the user clicks into the text bar and starts typing, the "Add Chore" button will appear.
 
 * **Will the page refresh when a user adds a new Chore?**
-<br>A: No, because that would be a poor user experience
+<br>A: No, the page will not refresh. It will add the chore to the list via AJAX.
 
 * **What happens if a user tries to add an empty/blank Chore to a list?**
 <br>A: The user will not be able to, because the "Add a Chore" button will be disabled until they start typing.
 
 * **How will the user know what Chore they are editing?**
-<br>A: The active Chore will become highlighted in yellow when they click on it.
+<br>A: The active Chore will become highlighted when they click on it.
 
 * **How will a user mark a Chore as complete?**
-<br>A: There will be a checkmark button at the top of the list that, when clicked, marks the active Chore as done.
+<br>A: There will be a checkmark button at the top of the list that, when clicked, marks the active Chore as completed.
 
 * **Will a user be able to add Notes to a Chore?**
 <br>A: This is something to discuss in the group. It means adding an additional table column to Chores.
@@ -309,18 +318,18 @@ As a **logged-in user**, I want to **be able to see a summary of my lists and ho
 <br>A: This is something to discuss in the group. It means adding an additional table column to Chores, and potentially more sidebar links, as well as additional sorting functions.
 
 * **Can a user edit a Chore name?**
-<br>A: A user can edit a Chore name.
+<br>A: A user can edit a Chore name via an Edit Chore button.
 
 * **Can a user delete a Chore?**
-<br>A: Yes, a user can delete a Chore.
+<br>A: Yes, a user can delete a Chore via a Delete Chore button.
 
 * **Can a user recover a deleted Chore?**
-<br>A: Not at this time.
+<br>A: No, this feature is unavailable at this time.
 
 * **Where will a user assign a Chore's point value?**
 <br>A: A user will assign a Chore's point value when adding the Chore.
 
-* **Will a Chore value be required?**
+* **Will a Chore point value be required?**
 <br>A: No, it is optional.
 
 * **Will a user be able to see completed Chores?**
@@ -333,28 +342,28 @@ As a **logged-in user**, I want to **be able to see a summary of my lists and ho
 
 **Given** that I'm a logged-in user: 
 1. **When** I try to access a list's Chores,
-<br> **Then** I will be sent to /list/listId/chores without the entire page refreshing.
+<br> **Then** I will be sent to /list/:id/chores without the entire page refreshing.
 
-2. **When** I wish to view a list's Chores, and I click on a list
+2. **When** I wish to view a list's Chores, and I click on that list
 <br>**Then** I will see that list's Chores.
 
 3. **When** I wish to view an individual chore, and I click on that Chore,
-<br> **Then** I will be sent to /list/listId/choreId
+<br> **Then** I will be sent to /list/:id/choreId
 
-4. **When** I wish to add a Chore, and I click on the "Add Chore" text bar,
+4. **When** I wish to add a Chore, and I click on the "Add Chore" text bar and begin typing,
 <br> **Then** the "Add Chore" button appears.
 
 5. **When** I wish to add a Chore, and I attempt to add a blank Chore,
-<br> **Then** I cannot because the "Add Chore" button is grayed out.
+<br> **Then** I cannot because the "Add Chore" button is unavailable until text is inputted.
 
-6. **When** I wish to add a Chore, and I click on the "add Chore" text bar and begin typing,
+6. **When** I wish to add a Chore, and I click on the "Add Chore" text bar and begin typing,
 <br> **Then** the 'Add Chore' button will become clickable.
 
 7. **When** I wish to assign a point value to a Chore, I create the Chore,
-<br> **Then** I can assign an optional point value to the Chore in a box below the Chore name.
+<br> **Then** I can assign an optional point value to the Chore in a field below the Chore name.
 
 8. **When** I wish to edit a Chore, and I click on the Chore I wish to edit,
-<br> **Then** the Chore becomes highlighted in yellow.
+<br> **Then** the Chore becomes highlighted.
 
 9. **When** I wish to edit a Chore, I click on the Chore I wish to edit,
 <br>**Then** a modal pops up that allows me to edit that Chore's text.
