@@ -17,7 +17,7 @@ As an **unauthorized user**, I want to **be able to login to the website via a f
 <br>A: Display a message "It's not me, It's you... Need valid login credentials."
 
 * **What happens if the user enters the wrong password?**
-<br>A: Display a message "It's not me, It's you... Valid login credentials needed."
+<br>A: Display a message "It's not me, It's you... Need valid login credentials."
 
 * **Should logging in use session-based or use token-based authentication?**
 <br>A: We will use session-based authentication for now
