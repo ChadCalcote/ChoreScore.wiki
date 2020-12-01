@@ -290,7 +290,7 @@ As a **logged-in user**, I would like to be able to **view and add chores to my 
 ### Questions
 
 * **What will be the route for this page?**
-<br>A: This page will be found at /lists/:id/chores
+<br>A: This page will be found at /dashboard
 
 * **Can a user view all of their Chores without them being sorted into individual Lists?**
 <br>A: Yes, the user will be able to view an unsorted list of Chores.
@@ -342,13 +342,13 @@ As a **logged-in user**, I would like to be able to **view and add chores to my 
 
 **Given** that I'm a logged-in user: 
 1. **When** I try to access a list's Chores,
-<br> **Then** I will be sent to /list/:id/chores without the entire page refreshing.
+<br> **Then** I will be sent to /dashboard without the entire page refreshing.
 
 2. **When** I wish to view a list's Chores, and I click on that list
 <br>**Then** I will see that list's Chores.
 
 3. **When** I wish to view an individual chore, and I click on that Chore,
-<br> **Then** I will be sent to /list/:id/choreId
+<br> **Then** I will be sent to /dashboard without the page refreshing
 
 4. **When** I wish to add a Chore, and I click on the "Add Chore" text bar and begin typing,
 <br> **Then** the "Add Chore" button appears.
